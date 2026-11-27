@@ -9,6 +9,7 @@ on:
       - main-internal
       - '*.x'
       - '*.x-internal'
+      - mh/test-mirror-action
 
 concurrency:
   group: group-ci-for-${{ github.ref }}
